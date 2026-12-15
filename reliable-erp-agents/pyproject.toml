@@ -1,0 +1,14 @@
+[project]
+name = "reliable-erp-agents"
+version = "0.1.0"
+description = "Examples for the series Building Reliable ERP Agents with LangChain and LangGraph."
+requires-python = ">=3.12"
+dependencies = [
+    "langchain==1.4.6",
+    "langgraph-checkpoint-sqlite==3.1.2",
+]
+
+[dependency-groups]
+dev = [
+    "ruff==0.17.7",
+]
